@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Sistema de Gerenciamento de Livros</title>
+</head>
+<body>
+    <h1>Sistema de Gerenciamento de Livros</h1>
+    <label for="bookName">Nome do Livro:</label><br>
+    <input type="text" id="bookName"><br><br>
+    <label for="authorName">Nome do Autor:</label><br>
+    <textarea id="authorName" rows="4"></textarea><br><br>
+    <label for="bookDescription">Descrição do Livro:</label><br>
+    <textarea id="bookDescription" rows="4"></textarea><br><br>
+    <label for="pagesNumber">Número de Páginas:</label><br>
+    <input type="number" id="pagesNumber"><br><br>
+    <button onclick="addBook()">Adicionar Livro</button>
+
+    <h2>Livros</h2>
+    <div id="books">
+        <!-- os livros serão exibidos aqui -->
+    </div>
+    <script src="./book_system.js"></script>
+</body>
+</html>
+
+<!-----Estrutura HTML: O código cria uma estrutura HTML básica para uma interface de Sistema de Gerenciamento de Livros. Consiste em vários elementos HTML, como <input>, <textarea> e <button>, usados para coletar informações sobre livros, incluindo o nome do livro, nome do autor, descrição do livro e o número de páginas. A interface fornece campos de entrada rotulados e um botão para adicionar livros ao sistema.
+
+Manipulação de entrada do usuário: Cada campo de entrada (nome do livro, nome do autor, descrição e número de páginas) está associado a um atributo ID, permitindo que o JavaScript recupere seus valores. Quando o botão “Adicionar Livro” é clicado, ele aciona a função addBook() (não incluída no código fornecido) para coletar os detalhes do livro inseridos nos campos de entrada.
+
+Seção de exibição de livros: O código inclui uma seção <div id="books"> destinada a exibir os livros adicionados. No entanto, falta a funcionalidade JavaScript para preencher e exibir os livros. Como está, esta seção é indicada como a área onde os livros serão exibidos, mas não há lógica JavaScript fornecida para mostrar os livros adicionados nesta seção.
+
+Para incluir o arquivo js em book_system.html, uma tag de script é usada no arquivo HTML acima da tag </body>.-->
