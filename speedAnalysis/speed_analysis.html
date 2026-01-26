@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Speed Test Analysis</title>
+</head>
+<body>
+  <h1>Speed Typing Analysis</h1>
+
+    <label for="inputText">Digite o seguinte texto:</label><br>
+    <textarea id="inputText"  cols="50" rows="5" readonly placeholder="Prepare-se para digitar..."></textarea><br>
+
+    <label for="userInput">Sua digitação:</label><br>
+    <textarea id="userInput"  cols="50" rows="5" placeholder="Comece a digitar quando estiver pronto"></textarea><br>
+    <button onclick="startTest()">Iniciar Teste</button>
+    <button onclick="endTest()">Finalizar Teste</button>
+    <div id="output"></div>
+    <script src="./speed_analysis.js"></script>
+</body>
+</html>
+
+
+<!-----Dentro do <body>, há um cabeçalho <h1> que exibe “Teste de Digitação Rápida” como o título da página. Inclui dois elementos <textarea>:
+
+O primeiro <textarea> com o ID inputText é marcado como somente leitura e serve como uma área de exibição para o texto que o usuário precisa digitar.
+O segundo <textarea> com o ID userInput é onde os usuários digitarão o texto exibido.
+Dois elementos <button> com um evento de clique configurado para as funções startTest() e endTest() iniciam o teste de digitação.
+
+Por fim, há dois elementos <div> com IDs output que exibirão os resultados do teste.
+
+Para incluir um arquivo JavaScript em speed_analysis.html, a tag script é usada no arquivo HTML acima da tag </body>.-->
